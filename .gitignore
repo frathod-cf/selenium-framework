@@ -1,0 +1,6 @@
+target/
+*.log
+*.class
+.DS_Store
+node_modules/
+test-output/
